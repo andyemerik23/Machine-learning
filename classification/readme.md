@@ -129,10 +129,10 @@ classification/
 
 | File | Description |
 |---|---|
-| `classification.ipynb` | Contains the complete machine learning lifecycle, including data loading, cleaning, EDA, preprocessing, feature engineering, model selection, training, evaluation, and deployment. |
-| `customer_churn.csv` | Synthetic dataset containing 1,215 customer records and 14 attributes. |
-| `README.md` | Provides project background, dataset documentation, analytical objectives, tools, and methodology. |
-| `insight.md` | Documents key analytical findings, feature relationships, model interpretation, and business insights. |
+| [classification.ipynb](classification/Classification_churn.ipynb) | Contains the complete machine learning lifecycle, including data loading, cleaning, EDA, preprocessing, feature engineering, model selection, training, evaluation, and deployment. |
+| [customer_churn.csv](https://github.com/andyemerik23/Machine-learning/blob/main/classification/churn_messy_dataset.csv) | Synthetic dataset containing 1,215 customer records and 14 attributes. |
+| [README.md](https://github.com/andyemerik23/Machine-learning/edit/main/classification/readme.md) | Provides project background, dataset documentation, analytical objectives, tools, and methodology. |
+| [insight.md](https://github.com/andyemerik23/Machine-learning/blob/main/classification/insight.md) | Documents key analytical findings, feature relationships, model interpretation, and business insights. |
 ---
 ## 6. Author
 This repo is made by [Andy Emerik](https://github.com/andyemerik23)
