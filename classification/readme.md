@@ -1,5 +1,9 @@
 # Customer Churn Prediction – Classification
 
+![Python](https://img.shields.io/badge/Python-3.12-blue?logo=python&logoColor=white)
+![Machine Learning](https://img.shields.io/badge/Machine%20Learning-Classification-orange)
+![Churn Analysis](https://img.shields.io/badge/Domain-Customer%20Churn-green)
+
 ## 1. Executive Summary
 
 This Customer Churn Prediction project presents an end-to-end machine learning classification workflow to investigate customer churn potential using a synthetic dataset containing **1,215 records and 14 columns**.
